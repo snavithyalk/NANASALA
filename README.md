@@ -1,2 +1,0 @@
-# NANASALA
-hi ew
