@@ -1,0 +1,26 @@
+{
+  "project_info": {
+    "project_number": "1094338811417",
+    "project_id": "adds-8e932",
+    "firebase_url": "https://adds-8e932.firebaseapp.com",
+    "storage_bucket": "adds-8e932.firebasestorage.app"
+  },
+  "web_app_config": {
+    "apiKey": "AIzaSyAFutjDOUmLYMSnX1S1N91tt-1rgRoZuV4",
+    "authDomain": "adds-8e932.firebaseapp.com",
+    "projectId": "adds-8e932",
+    "storageBucket": "adds-8e932.firebasestorage.app",
+    "messagingSenderId": "1094338811417",
+    "appId": "1:1094338811417:web:8c96f97f6a824a5fcafc88",
+    "measurementId": "G-PSW0LN9TR1"
+  },
+  "hosting": {
+    "public": ".",
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
